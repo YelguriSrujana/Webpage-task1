@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-image: url("https://img.freepik.com/premium-photo/healthy-lifestyle-accessories-green-background_185193-41701.jpg?w=2000");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+}
+
+h1 {
+  color: red;
+  margin: 10px;
+  padding: 10px;
+  font-size: 50px;
+}
+p{
+  color:black;
+
+}
+
+a {
+  color: #218838;
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #218838;
+}
